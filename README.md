@@ -31,7 +31,7 @@ Third-year Electronics Engineering student at **HBTU Kanpur**, working across th
 
 ## ⚡ Featured build
 
-### RouteWise — Cost-Aware LLM Router
+### RouteWise — Cost-Aware LLM Router 
 
 > **Route every query to the cheapest model that answers it well.**
 
